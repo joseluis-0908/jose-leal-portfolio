@@ -3,6 +3,7 @@ import { RouterOutlet } from '@angular/router';
 import { Hero } from './features/hero/hero';
 import { About } from './features/about/about';
 import { Skills } from './features/skills/skills';
+import { Experience } from './features/experience/experience';
 
 @Component({
   selector: 'app-root',
@@ -10,7 +11,8 @@ import { Skills } from './features/skills/skills';
   imports: [RouterOutlet,
     Hero,
     About,
-    Skills
+    Skills,
+    Experience,
   ],
   templateUrl: './app.html',
   styleUrl: './app.css'
