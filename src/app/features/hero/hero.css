@@ -1,0 +1,83 @@
+h1 {
+  color: rgba(43, 255, 0, 0.767);
+  font-size: 60px;
+}
+
+h1, h4 {
+  margin: 0;
+}
+.header-info {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #0f172a;
+  margin: 0;
+  padding: 40px 24px;
+}
+
+.bio {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #0d61d8;
+  max-width: 600px;
+  font-weight:bold;
+  font-style: italic;
+}
+#tec{
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;        /*  espacio entre botones */
+  margin-top: 24px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-tercer {
+  background-color: rgb(83, 134, 230);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px; /* Espacio interno para que no se vean apretados */
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Efecto suave al pasar el mouse */
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-tercer:hover {
+  background-color: rgb(62, 111, 204);
+}
+
+.contenedor-principal {
+  min-height: 30vh;
+  display: flex;
+  align-items: center; /* Alinea verticalmente la foto con el texto */
+  gap: 80px;           /* Espacio entre el texto y la foto */
+}
+
+.foto-perfil {
+  gap: 80px;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  object-position: top; /* Centra la foto hacia arriba para no cortar tu cabeza */
+  border-radius: 50%;
+  border: 4px solid rgb(83, 134, 230);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.derecha {
+  flex-shrink: 0;  /* Evita que la foto se aplaste o distorsione */
+}
+

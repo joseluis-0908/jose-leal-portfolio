@@ -1,9 +1,17 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Hero } from './features/hero/hero';
+import { About } from './features/about/about';
+import { Skills } from './features/skills/skills';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet,
+    Hero,
+    About,
+    Skills
+  ],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
