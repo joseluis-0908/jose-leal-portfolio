@@ -1,0 +1,137 @@
+.projects-section {
+  max-width: 1100px; /* Mismo ancho que todas tus secciones */
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-tag {
+  display: inline-block;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.9rem;
+  border-radius: 9999px;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.projects-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Cuadrícula de 2 columnas iguales */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjeta blanca moderna */
+.project-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.1);
+  border-color: #93c5fd;
+}
+
+/* Cabecera de la tarjeta: Título + Estado */
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project-top h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Etiquetas de estado */
+.project-status {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.status-dev {
+  background-color: #fef3c7; /* Amarillo suave para proyecto en progreso */
+  color: #b45309;
+}
+
+.status-done {
+  background-color: #dcfce7; /* Verde suave para proyecto implementado */
+  color: #15803d;
+}
+
+/* Stack tecnológico */
+.project-tech {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2563eb;
+  background-color: #eff6ff;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  margin: 0 0 1rem 0;
+}
+
+/* Descripción */
+.project-description {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+  flex: 1; /* Empuja el botón siempre al fondo de la tarjeta */
+}
+
+/* Botón de enlace */
+.project-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-github {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #2563eb;
+  border: 1.5px solid #bfdbfe;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+.btn-github:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
