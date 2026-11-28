@@ -1,103 +1,124 @@
+.contenedor-principal {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.izquierda {
+  flex: 1;
+}
+
 h1 {
-  color: rgba(10, 10, 10, 0.842);
-  font-size: 60px;
+  color: #0f172a;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 0.4rem 0;
 }
 
-h1, h4 {
-  margin: 0;
-}
-.header-info {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+.back {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 0.75rem 0;
 }
 
-body {
-  margin: 0;
-  padding: 2.5rem 1rem; /* Espacio arriba, abajo y a los lados para que se vea el marco exterior */
-  min-height: 100vh;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  /* Fondo exterior con contraste suave */
-  background: linear-gradient(135deg, #cbd5e1 0%, #e2e8f0 50%, #dbeafe 100%);
-  box-sizing: border-box;
+.tech-stack {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 1.25rem 0;
 }
-.back{
-margin: 0;
-}
-.tech-stack{
-  font-size: 1.1rem;        /* Tamaño estándar más grande y legible (16px) */
-  font-weight: 500;       /* Un poco más de grosor para que destaque */
-  color: #334155;         /* Gris pizarra oscuro */
-  line-height: 1.6;       /* Buen espacio si se divide en dos líneas */
-  margin: 0.5rem 0 1.25rem 0;
-}
+
 .bio {
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   font-weight: 600;
-  color: #2563eb; /* Azul profesional */
-  margin: 6;
-}
-#tec{
+  color: #2563eb;
+  line-height: 1.5;
   margin: 0;
-
 }
 
+/* Contenedor de botones */
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;        /*  espacio entre botones */
-  margin-top: 24px;
+  gap: 1rem;
+  margin-top: 1.75rem;
 }
 
-.btn-primary{
-background-color: #2563eb;
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  padding: 10px 20px; /* Espacio interno para que no se vean apretados */
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-.btn-secondary,
-.btn-tercer{
-  background-color: rgb(83, 134, 230);
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  padding: 10px 20px; /* Espacio interno para que no se vean apretados */
+/* Estilo base compartido */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
   font-size: 0.95rem;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: all 0.2s ease;
 }
 
-/* Efecto suave al pasar el mouse */
-.btn-primary:hover,
-.btn-secondary:hover,
-.btn-tercer:hover {
-  background-color: rgb(62, 111, 204);
+/* Botón Principal: Descargar CV */
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 2px solid #2563eb;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
 }
 
-.contenedor-principal {
-  margin: 0 auto;    /* Lo centra horizontalmente */
-  max-width: 1100px; /* Evita que se pegue a los bordes en pantallas grandes */
-  justify-content: space-between;
-  min-height: 30vh;
-  padding: 4rem 2rem;
-  display: flex;
-  align-items: center; /* Alinea verticalmente la foto con el texto */
-  gap: 80px;           /* Espacio entre el texto y la foto */
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Botón Secundario: Ver proyectos */
+.btn-secondary {
+  background-color: #ffffff;
+  color: #2563eb;
+  border: 2px solid #cbd5e1;
+}
+
+.btn-secondary:hover {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+  transform: translateY(-2px);
+}
+
+/* Imagen de perfil */
+.derecha {
+  flex-shrink: 0;
 }
 
 .foto-perfil {
-   width: 280px;            /* Más presencia horizontal */
-  height: 330px;           /* Más altura para empatar con el texto */
-  object-fit: cover;       /* Evita que tu rostro se estire o deforme */
-  object-position: top;    /* Asegura que no se corte la parte superior de tu cabeza */
-  border-radius: 20px;     /* Esquinas redondeadas modernas */
+  width: 280px;
+  height: 330px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 20px;
   border: 4px solid #ffffff;
   box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
 }
 
-.derecha {
-  flex-shrink: 0;  /* Evita que la foto se aplaste o distorsione */
-}
+/* Adaptación para celulares y tablets */
+@media (max-width: 850px) {
+  .contenedor-principal {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2.5rem;
+    padding: 2.5rem 1.5rem;
+  }
 
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+}

@@ -6,6 +6,8 @@ import { Skills } from './features/skills/skills';
 import { Experience } from './features/experience/experience';
 import { Projects } from './features/projects/projects';
 import {Certifications} from './features/certifications/certifications';
+import {Contact} from './features/contact/contact';
+import {Footer} from './layout/footer/footer';
 @Component({
   selector: 'app-root',
   standalone: true,
@@ -16,6 +18,8 @@ import {Certifications} from './features/certifications/certifications';
     Experience,
     Projects,
     Certifications,
+    Contact,
+    Footer,
   ],
   templateUrl: './app.html',
   styleUrl: './app.css'
