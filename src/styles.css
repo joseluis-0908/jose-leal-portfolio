@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #0f172a;
+  /* Tu fondo degradado azulado suave en toda la página */
+  background: linear-gradient(135deg, #b2cce6 0%, #b6c9e2 50%, #e2ebf7 100%);
+  box-sizing: border-box;
+}
